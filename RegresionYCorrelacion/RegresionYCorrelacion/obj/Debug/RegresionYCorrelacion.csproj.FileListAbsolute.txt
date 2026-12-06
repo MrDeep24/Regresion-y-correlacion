@@ -1,0 +1,7 @@
+C:\Users\HUAWEI\source\repos\RegresionYCorrelacion\RegresionYCorrelacion\bin\Debug\RegresionYCorrelacion.exe.config
+C:\Users\HUAWEI\source\repos\RegresionYCorrelacion\RegresionYCorrelacion\bin\Debug\RegresionYCorrelacion.exe
+C:\Users\HUAWEI\source\repos\RegresionYCorrelacion\RegresionYCorrelacion\bin\Debug\RegresionYCorrelacion.pdb
+C:\Users\HUAWEI\source\repos\RegresionYCorrelacion\RegresionYCorrelacion\obj\Debug\RegresionYCorrelacion.csproj.AssemblyReference.cache
+C:\Users\HUAWEI\source\repos\RegresionYCorrelacion\RegresionYCorrelacion\obj\Debug\RegresionYCorrelacion.csproj.CoreCompileInputs.cache
+C:\Users\HUAWEI\source\repos\RegresionYCorrelacion\RegresionYCorrelacion\obj\Debug\RegresionYCorrelacion.exe
+C:\Users\HUAWEI\source\repos\RegresionYCorrelacion\RegresionYCorrelacion\obj\Debug\RegresionYCorrelacion.pdb
